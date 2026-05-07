@@ -1,0 +1,68 @@
+Smart Reminder Schedule
+==================================================
+Generated: 2026-05-07
+Total reminders: 13
+
+── 2026-06-08 ──
+  🟡 Coming up  [HIGH] Submit tax documents
+    Deadline: 2026-06-15
+    Context:  personal
+
+── 2026-06-12 ──
+  🟠 Due very soon  [HIGH] Submit tax documents
+    Deadline: 2026-06-15
+    Context:  personal
+
+── 2026-06-14 ──
+  🔴 Due tomorrow  [HIGH] Submit tax documents
+    Deadline: 2026-06-15
+    Context:  personal
+
+── 2026-06-15 ──
+  ⚡ DUE TODAY  [HIGH] Submit tax documents
+    Deadline: 2026-06-15
+    Context:  personal
+
+── 2026-06-18 ──
+  🟡 Coming up  [HIGH] Prepare quarterly report
+    Deadline: 2026-06-25
+    Context:  work
+
+── 2026-06-19 ──
+  🟠 Due very soon  [MEDIUM] Follow up with vendor
+    Deadline: 2026-06-22
+    Context:  work
+
+── 2026-06-21 ──
+  🔴 Due tomorrow  [MEDIUM] Follow up with vendor
+    Deadline: 2026-06-22
+    Context:  work
+
+── 2026-06-22 ──
+  🟠 Due very soon  [HIGH] Prepare quarterly report
+    Deadline: 2026-06-25
+    Context:  work
+
+── 2026-06-24 ──
+  🔴 Due tomorrow  [HIGH] Prepare quarterly report
+    Deadline: 2026-06-25
+    Context:  work
+
+── 2026-06-25 ──
+  ⚡ DUE TODAY  [HIGH] Prepare quarterly report
+    Deadline: 2026-06-25
+    Context:  work
+
+── 2026-06-27 ──
+  🔴 Due tomorrow  [LOW] Buy birthday gift
+    Deadline: 2026-06-28
+    Context:  personal
+  🟠 Due very soon  [MEDIUM] Book car service
+    Deadline: 2026-06-30
+    Context:  personal
+
+── 2026-06-29 ──
+  🔴 Due tomorrow  [MEDIUM] Book car service
+    Deadline: 2026-06-30
+    Context:  personal
+

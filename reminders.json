@@ -1,0 +1,132 @@
+[
+  {
+    "task": "Submit tax documents",
+    "context": "personal",
+    "priority": "high",
+    "deadline": "2026-06-15",
+    "remind_on": "2026-06-08",
+    "days_until_deadline": 39,
+    "urgency": "\ud83d\udfe1 Coming up",
+    "message": "Reminder: 'Submit tax documents' is due on 2026-06-15. [\ud83d\udfe1 Coming up]"
+  },
+  {
+    "task": "Submit tax documents",
+    "context": "personal",
+    "priority": "high",
+    "deadline": "2026-06-15",
+    "remind_on": "2026-06-12",
+    "days_until_deadline": 39,
+    "urgency": "\ud83d\udfe0 Due very soon",
+    "message": "Reminder: 'Submit tax documents' is due on 2026-06-15. [\ud83d\udfe0 Due very soon]"
+  },
+  {
+    "task": "Submit tax documents",
+    "context": "personal",
+    "priority": "high",
+    "deadline": "2026-06-15",
+    "remind_on": "2026-06-14",
+    "days_until_deadline": 39,
+    "urgency": "\ud83d\udd34 Due tomorrow",
+    "message": "Reminder: 'Submit tax documents' is due on 2026-06-15. [\ud83d\udd34 Due tomorrow]"
+  },
+  {
+    "task": "Submit tax documents",
+    "context": "personal",
+    "priority": "high",
+    "deadline": "2026-06-15",
+    "remind_on": "2026-06-15",
+    "days_until_deadline": 39,
+    "urgency": "\u26a1 DUE TODAY",
+    "message": "Reminder: 'Submit tax documents' is due on 2026-06-15. [\u26a1 DUE TODAY]"
+  },
+  {
+    "task": "Prepare quarterly report",
+    "context": "work",
+    "priority": "high",
+    "deadline": "2026-06-25",
+    "remind_on": "2026-06-18",
+    "days_until_deadline": 49,
+    "urgency": "\ud83d\udfe1 Coming up",
+    "message": "Reminder: 'Prepare quarterly report' is due on 2026-06-25. [\ud83d\udfe1 Coming up]"
+  },
+  {
+    "task": "Follow up with vendor",
+    "context": "work",
+    "priority": "medium",
+    "deadline": "2026-06-22",
+    "remind_on": "2026-06-19",
+    "days_until_deadline": 46,
+    "urgency": "\ud83d\udfe0 Due very soon",
+    "message": "Reminder: 'Follow up with vendor' is due on 2026-06-22. [\ud83d\udfe0 Due very soon]"
+  },
+  {
+    "task": "Follow up with vendor",
+    "context": "work",
+    "priority": "medium",
+    "deadline": "2026-06-22",
+    "remind_on": "2026-06-21",
+    "days_until_deadline": 46,
+    "urgency": "\ud83d\udd34 Due tomorrow",
+    "message": "Reminder: 'Follow up with vendor' is due on 2026-06-22. [\ud83d\udd34 Due tomorrow]"
+  },
+  {
+    "task": "Prepare quarterly report",
+    "context": "work",
+    "priority": "high",
+    "deadline": "2026-06-25",
+    "remind_on": "2026-06-22",
+    "days_until_deadline": 49,
+    "urgency": "\ud83d\udfe0 Due very soon",
+    "message": "Reminder: 'Prepare quarterly report' is due on 2026-06-25. [\ud83d\udfe0 Due very soon]"
+  },
+  {
+    "task": "Prepare quarterly report",
+    "context": "work",
+    "priority": "high",
+    "deadline": "2026-06-25",
+    "remind_on": "2026-06-24",
+    "days_until_deadline": 49,
+    "urgency": "\ud83d\udd34 Due tomorrow",
+    "message": "Reminder: 'Prepare quarterly report' is due on 2026-06-25. [\ud83d\udd34 Due tomorrow]"
+  },
+  {
+    "task": "Prepare quarterly report",
+    "context": "work",
+    "priority": "high",
+    "deadline": "2026-06-25",
+    "remind_on": "2026-06-25",
+    "days_until_deadline": 49,
+    "urgency": "\u26a1 DUE TODAY",
+    "message": "Reminder: 'Prepare quarterly report' is due on 2026-06-25. [\u26a1 DUE TODAY]"
+  },
+  {
+    "task": "Buy birthday gift",
+    "context": "personal",
+    "priority": "low",
+    "deadline": "2026-06-28",
+    "remind_on": "2026-06-27",
+    "days_until_deadline": 52,
+    "urgency": "\ud83d\udd34 Due tomorrow",
+    "message": "Reminder: 'Buy birthday gift' is due on 2026-06-28. [\ud83d\udd34 Due tomorrow]"
+  },
+  {
+    "task": "Book car service",
+    "context": "personal",
+    "priority": "medium",
+    "deadline": "2026-06-30",
+    "remind_on": "2026-06-27",
+    "days_until_deadline": 54,
+    "urgency": "\ud83d\udfe0 Due very soon",
+    "message": "Reminder: 'Book car service' is due on 2026-06-30. [\ud83d\udfe0 Due very soon]"
+  },
+  {
+    "task": "Book car service",
+    "context": "personal",
+    "priority": "medium",
+    "deadline": "2026-06-30",
+    "remind_on": "2026-06-29",
+    "days_until_deadline": 54,
+    "urgency": "\ud83d\udd34 Due tomorrow",
+    "message": "Reminder: 'Book car service' is due on 2026-06-30. [\ud83d\udd34 Due tomorrow]"
+  }
+]
